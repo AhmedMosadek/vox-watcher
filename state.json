@@ -558,13 +558,11 @@
       "title": "Dune: Part One",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-13",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
         "Mall of Egypt"
       ]
     },
@@ -819,6 +817,5 @@
       "notified_cinemas": []
     }
   },
-  "initialized": true,
-  "fail_count": 1
+  "initialized": true
 }
