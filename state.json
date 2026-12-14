@@ -692,14 +692,12 @@
       "title": "The Odyssey (Re-Release)",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza"
+        "City Centre Alexandria"
       ],
       "last_seen": "2026-12-14",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza"
+        "City Centre Alexandria"
       ]
     },
     "moana-arabic": {
