@@ -476,15 +476,11 @@
     },
     "dune-part-one-re-release": {
       "title": "Dune: Part One",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-15",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "dune-part-two-re-release": {
       "title": "Dune: Part Two",
