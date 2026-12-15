@@ -650,15 +650,11 @@
     },
     "the-odyssey-re-release": {
       "title": "The Odyssey (Re-Release)",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-15",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "moana-arabic": {
       "title": "Moana",
@@ -690,15 +686,11 @@
     },
     "grin": {
       "title": "Grin",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-15",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "bury-the-devil": {
       "title": "Bury The Devil",
