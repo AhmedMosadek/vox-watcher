@@ -749,6 +749,14 @@
       "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "sonic-the-hedgehog-4": {
+      "title": "Sonic The Hedgehog 4",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
