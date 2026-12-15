@@ -751,7 +751,5 @@
       "notified_cinemas": []
     }
   },
-  "initialized": true,
-  "fail_count": 38,
-  "fail_alerted": true
+  "initialized": true
 }
