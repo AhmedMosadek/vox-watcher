@@ -8,7 +8,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -72,7 +72,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -88,7 +88,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -110,7 +110,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -132,7 +132,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -148,7 +148,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -164,7 +164,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -180,7 +180,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -196,7 +196,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -208,7 +208,7 @@
       "title": "Jumanji: Open World",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -216,7 +216,7 @@
       "title": "Children of Blood and Bone",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -224,7 +224,7 @@
       "title": "Narnia: The Magician's Nephew",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -232,7 +232,7 @@
       "title": "Day Drinker",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -244,7 +244,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -266,7 +266,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -286,7 +286,7 @@
       "cinemas": [
         "City Centre Alexandria"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria"
@@ -296,7 +296,7 @@
       "title": "Mamsous",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -313,38 +313,6 @@
       "alerted": false,
       "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-palace-of-desire-arabic": {
-      "title": "CIFF 2026: Palace of Desire",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-15",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-the-sin-arabic": {
-      "title": "CIFF 2026: The Sin",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-15",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-inherited-persian": {
-      "title": "CIFF 2026: Inherited",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-15",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-my-wife-general-manager-arabic": {
-      "title": "CIFF 2026: My Wife, General Manager",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -472,7 +440,7 @@
       "title": "The Angry Birds Movie 3",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -516,7 +484,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -532,7 +500,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -572,7 +540,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -616,7 +584,7 @@
       "title": "The Beekeeper 2",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -628,7 +596,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -643,7 +611,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Almaza",
@@ -678,7 +646,7 @@
       "title": "K-Pop: The Debut",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -706,7 +674,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -728,7 +696,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -742,7 +710,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -756,7 +724,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -768,7 +736,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -778,7 +746,7 @@
       "title": "River",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-15",
       "booking_open": false,
       "notified_cinemas": []
     }
