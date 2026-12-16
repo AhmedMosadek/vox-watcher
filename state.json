@@ -675,6 +675,14 @@
       "last_seen": "2026-12-16",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "artificial": {
+      "title": "Artificial",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
