@@ -691,6 +691,14 @@
       "last_seen": "2026-12-16",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "double-oh-7-arabic": {
+      "title": "Double Oh 7",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
