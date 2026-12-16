@@ -4,11 +4,11 @@
       "title": "Wala Kan Ala El-Bal",
       "alerted": true,
       "cinemas": [
-        "Mall of Egypt"
+        "City Centre Almaza"
       ],
       "last_seen": "2026-12-16",
       "notified_cinemas": [
-        "Mall of Egypt"
+        "City Centre Almaza"
       ],
       "booking_open": true
     },
@@ -120,12 +120,14 @@
       "title": "Hadoota",
       "alerted": true,
       "cinemas": [
-        "Mall of Egypt"
+        "City Centre Alexandria",
+        "City Centre Almaza"
       ],
       "last_seen": "2026-12-16",
       "booking_open": true,
       "notified_cinemas": [
-        "Mall of Egypt"
+        "City Centre Alexandria",
+        "City Centre Almaza"
       ]
     },
     "the-hunger-games-sunrise-on-the-reaping": {
