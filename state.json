@@ -160,15 +160,11 @@
     },
     "violent-night-2": {
       "title": "Violent Night 2",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-16",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "avengers-doomsday": {
       "title": "Avengers: Doomsday",
