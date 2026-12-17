@@ -66,10 +66,14 @@
       "title": "Avengers: Doomsday (Infinity Vision)",
       "alerted": true,
       "cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-17",
       "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "booking_open": true
@@ -120,13 +124,11 @@
       "title": "Hadoota",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
         "City Centre Almaza"
       ],
       "last_seen": "2026-12-17",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
         "City Centre Almaza"
       ]
     },
