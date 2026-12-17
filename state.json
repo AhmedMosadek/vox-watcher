@@ -440,12 +440,16 @@
       "title": "Lela Bazit Khalis",
       "alerted": true,
       "cinemas": [
-        "City Centre Almaza"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-17",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Almaza"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ]
     },
     "dune-part-thre-preview-screening": {
