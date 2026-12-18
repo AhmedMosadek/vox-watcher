@@ -7,7 +7,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Almaza",
         "Mall of Egypt"
@@ -30,22 +30,6 @@
       "notified_cinemas": [],
       "booking_open": false
     },
-    "other-mommy": {
-      "title": "Other Mommy",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "notified_cinemas": [],
-      "booking_open": false
-    },
-    "resident-evil": {
-      "title": "Resident Evil",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "notified_cinemas": [],
-      "booking_open": false
-    },
     "the-odyssey": {
       "title": "The Odyssey",
       "alerted": false,
@@ -53,14 +37,6 @@
       "last_seen": "2026-12-02",
       "booking_open": false,
       "notified_cinemas": []
-    },
-    "naseeb-arabic": {
-      "title": "Naseeb",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "notified_cinemas": [],
-      "booking_open": false
     },
     "avengers-doomsday-infinity-vision": {
       "title": "Avengers: Doomsday (Infinity Vision)",
@@ -70,7 +46,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -86,7 +62,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -94,21 +70,13 @@
       ],
       "booking_open": true
     },
-    "sense-and-sensibility": {
-      "title": "Sense and Sensibility",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "notified_cinemas": [],
-      "booking_open": false
-    },
     "the-cat-in-the-hat": {
       "title": "The Cat In The Hat",
       "alerted": true,
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -130,7 +98,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -146,7 +114,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -161,7 +129,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Almaza",
@@ -184,7 +152,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -196,7 +164,7 @@
       "title": "Jumanji: Open World",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -204,7 +172,7 @@
       "title": "Children of Blood and Bone",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -212,7 +180,7 @@
       "title": "Narnia: The Magician's Nephew",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -220,7 +188,7 @@
       "title": "Day Drinker",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -231,7 +199,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Almaza",
         "Mall of Egypt"
@@ -268,7 +236,7 @@
       "cinemas": [
         "City Centre Alexandria"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria"
@@ -278,7 +246,7 @@
       "title": "Mamsous",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -298,59 +266,11 @@
       "booking_open": false,
       "notified_cinemas": []
     },
-    "ciff-2026-the-people-and-the-nile-arabic": {
-      "title": "CIFF 2026: The People and The Nile",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-the-female-idol-arabic": {
-      "title": "CIFF 2026: The Female Idol",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-summer-meadow-french-arabic": {
-      "title": "CIFF 2026: Summer Meadow",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-shafika-the-copt-arabic": {
-      "title": "CIFF 2026: Shafika the Copt",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
     "ciff-2026-the-second-wife-arabic": {
       "title": "CIFF 2026: The Second Wife",
       "alerted": false,
       "cinemas": [],
       "last_seen": "2026-11-19",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "ciff-2026-the-violinist-english-japanese": {
-      "title": "CIFF 2026: The Violinist",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
-    "best-pancakes-in-the-county": {
-      "title": "Best Pancakes in the County",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -366,7 +286,7 @@
       "title": "The Angry Birds Movie 3",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -450,7 +370,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -494,7 +414,7 @@
       "title": "The Beekeeper 2",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -542,7 +462,7 @@
       "title": "K-Pop: The Debut",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -614,7 +534,7 @@
       "title": "River",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -622,7 +542,7 @@
       "title": "Sonic The Hedgehog 4",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -630,7 +550,7 @@
       "title": "Artificial",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -638,7 +558,7 @@
       "title": "Visitation",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "booking_open": false,
       "notified_cinemas": []
     },
