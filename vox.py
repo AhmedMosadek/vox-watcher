@@ -7,12 +7,13 @@ Alerts you when:
   2. Booking opens for a movie (showtimes appear on its page)
   3. A movie you were alerted about gets showtimes at a new cinema
 
+Send /filters to the configured Telegram chat to manage movie and cinema keywords.
+
 Usage:
   python vox.py --get-chat-id   # find your Telegram chat id (after messaging your bot)
   python vox.py --test          # check the site + send a test Telegram message
   python vox.py                 # normal run (cron runs this every 5 minutes)
 """
-import fcntl
 import json
 import os
 import re
@@ -45,18 +46,22 @@ FORGET_AFTER_DAYS = 30            # forget movies unlisted for this long
 # ---------- config ----------
 def load_env():
     if ENV_FILE.exists():
-        for line in ENV_FILE.read_text().splitlines():
+        for line in ENV_FILE.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
 
+def parse_filter(value):
+    return [term.strip() for term in value.split(",") if term.strip()]
+
+
 load_env()
 TOKEN = os.environ.get("TELEGRAM_TOKEN", "")
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
-# Optional, comma separated, e.g. "Almaza,Mall of Egypt". Empty = any cinema.
-WATCH_CINEMAS = [c.strip().lower() for c in os.environ.get("WATCH_CINEMAS", "").split(",") if c.strip()]
+WATCH_MOVIES = parse_filter(os.getenv("WATCH_MOVIES", "")) or ["Dune", "Doomsday"]
+WATCH_CINEMAS = parse_filter(os.getenv("WATCH_CINEMAS", "")) or ["Almaza"]
 
 BROWSER_HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
@@ -105,13 +110,13 @@ def fetch(url):
 
 def load_state():
     if STATE_FILE.exists():
-        return json.loads(STATE_FILE.read_text())
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
     return {}
 
 
 def save_state(state):
     tmp = STATE_FILE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(state, indent=2, ensure_ascii=False))
+    tmp.write_text(json.dumps(state, indent=2, ensure_ascii=False), encoding="utf-8")
     tmp.replace(STATE_FILE)
 
 
@@ -157,13 +162,64 @@ def booking_status(html):
     return found, sorted(cinemas)
 
 
-def relevant(cinemas):
-    if not WATCH_CINEMAS:
-        return cinemas or ["(any)"]
-    return [c for c in cinemas if any(w in c.lower() for w in WATCH_CINEMAS)]
+def matches(name, terms):
+    return not terms or any(term.casefold() in name.casefold() for term in terms)
 
 
 # ---------- commands ----------
+def active_filters(state):
+    filters = state.get("filters", {})
+    return filters.get("movies", WATCH_MOVIES), filters.get("cinemas", WATCH_CINEMAS)
+
+
+def handle_command(state, text):
+    parts = text.strip().split(maxsplit=1)
+    if not parts:
+        return
+    command = parts[0].lower()
+    if command not in ("/movies", "/cinemas", "/start", "/help", "/filters"):
+        return
+    if command in ("/movies", "/cinemas") and len(parts) == 2:
+        value = parts[1]
+        terms = parse_filter(value)
+        if not terms or len(value) > 500:
+            send("Use comma-separated keywords (up to 500 characters). Filters unchanged.")
+            return
+        state.setdefault("filters", {})[command[1:]] = [] if value.casefold() == "all" else terms
+
+    movies, cinemas = active_filters(state)
+    send(f"🎬 Movies: {', '.join(movies) or 'all'}\n"
+         f"📍 Cinemas: {', '.join(cinemas) or 'all'}\n\n"
+         "Replace either list with keywords, for example:\n"
+         "/movies Dune, Doomsday\n"
+         "/cinemas Almaza\n"
+         "Use /movies all or /cinemas all to remove a filter.\n"
+         "With a cinema filter, alerts wait for matching showtimes.")
+
+
+def poll_commands(state):
+    if not TOKEN or not CHAT_ID:
+        return
+    try:
+        response = requests.get(
+            f"https://api.telegram.org/bot{TOKEN}/getUpdates",
+            params={"offset": state.get("telegram_offset", 0), "timeout": 0},
+            timeout=15,
+        )
+        response.raise_for_status()
+        updates = response.json()["result"]
+    except (requests.RequestException, ValueError, KeyError) as exc:
+        # Request errors can contain the bot token in the URL.
+        log(f"Could not read Telegram commands ({type(exc).__name__}). Keeping existing filters.")
+        return
+
+    for update in updates:
+        state["telegram_offset"] = update["update_id"] + 1
+        message = update.get("message", {})
+        if str(message.get("chat", {}).get("id")) == CHAT_ID:
+            handle_command(state, message.get("text", ""))
+
+
 def get_chat_id():
     if not TOKEN:
         print("Put TELEGRAM_TOKEN in .env first.")
@@ -197,6 +253,8 @@ def run():
     state = load_state()
     baseline = not state.get("initialized")
     movies = state.setdefault("movies", {})
+    poll_commands(state)
+    movie_terms, cinema_terms = active_filters(state)
     try:
         soon = list_movies(fetch(COMING_SOON_URL))
         showing = list_movies(fetch(NOW_SHOWING_URL))
@@ -204,41 +262,45 @@ def run():
         if not listed:
             raise RuntimeError("No movies found. VOX may have changed its site layout.")
 
-        # 1) New listings
+        # Keep the full listing history so changing filters won't replay old listings.
+        watched = {}
         for slug, title in listed.items():
-            if slug not in movies:
-                movies[slug] = {"title": title, "alerted": False, "cinemas": []}
-                if not baseline:
-                    where = "Coming Soon" if slug in soon else "Now Showing"
-                    send(f"🎬 New on VOX Egypt ({where}): {title}\n{BASE}/movies/{slug}")
-                    log(f"New listing: {title}")
-            movies[slug]["last_seen"] = now_iso()[:10]  # date only, so state changes rarely
-
-        # 2) Booking status
-        for slug, info in movies.items():
-            if slug not in listed:
+            is_new = slug not in movies
+            info = movies.setdefault(slug, {"alerted": False, "cinemas": []})
+            info["title"] = title
+            info["last_seen"] = now_iso()[:10]
+            if not matches(title, movie_terms):
                 continue
-            if info.get("alerted") and slug in showing:
-                continue  # already open and now showing: nothing new to learn
+            watched[slug] = info
+            # Listings don't identify cinemas. Wait for a matching booking instead.
+            if is_new and not baseline and not cinema_terms:
+                where = "Coming Soon" if slug in soon else "Now Showing"
+                send(f"🎬 New on VOX Egypt ({where}): {title}\n{BASE}/movies/{slug}")
+                log(f"New listing: {title}")
+
+        for slug, info in watched.items():
+            if info.get("alerted") and slug in showing and not cinema_terms:
+                continue
             is_open, cinemas = booking_status(fetch(f"{BASE}/movies/{slug}"))
             time.sleep(1)
             if not is_open:
                 continue
+            relevant = [c for c in cinemas if matches(c, cinema_terms)]
+            if cinema_terms and not relevant:
+                continue
             known = set(info.get("cinemas", []))
-            new = [c for c in cinemas if c not in known]
-            info["cinemas"] = sorted(known | set(cinemas))
-            rel = relevant(cinemas)
+            new = [c for c in relevant if c not in known]
+            info["cinemas"] = sorted(known.union(relevant))
+            was_alerted = info.get("alerted")
+            info["alerted"] = True
             if baseline:
-                info["alerted"] = bool(rel)
-            elif not info.get("alerted") and rel:
-                info["alerted"] = True
-                where = ", ".join(cinemas) if cinemas else "see page"
+                continue
+            if not was_alerted:
+                where = ", ".join(relevant) or "see page"
                 send(f"🎟️ BOOKING OPEN: {info['title']}\nCinemas: {where}\n{BASE}/movies/{slug}")
                 log(f"Booking open: {info['title']}")
-            elif info.get("alerted"):
-                new_rel = relevant(new) if new else []
-                if new and new_rel and new_rel != ["(any)"]:
-                    send(f"➕ More showtimes for {info['title']}: {', '.join(new_rel)}\n{BASE}/movies/{slug}")
+            elif new:
+                send(f"➕ More showtimes for {info['title']}: {', '.join(new)}\n{BASE}/movies/{slug}")
 
         # Forget movies unlisted for a long time
         cutoff = time.time() - FORGET_AFTER_DAYS * 86400
@@ -248,8 +310,7 @@ def run():
 
         if baseline:
             state["initialized"] = True
-            send(f"👀 VOX watcher is running. Tracking {len(listed)} movies.\n"
-                 f"You'll get alerts for new listings and when booking opens.")
+            send(f"👀 VOX watcher is running. Tracking {len(watched)} movies.")
         if state.get("fail_alerted"):
             send("✅ VOX watcher is working again.")
         state.pop("fail_count", None)
@@ -267,8 +328,13 @@ def run():
 if __name__ == "__main__":
     lock = open(LOCK_FILE, "w")
     try:
-        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    except BlockingIOError:
+        if os.name == "nt":
+            import msvcrt
+            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except (BlockingIOError, PermissionError):
         sys.exit(0)  # previous run still going
     if "--get-chat-id" in sys.argv:
         get_chat_id()
