@@ -4,248 +4,55 @@
       "title": "Wala Kan Ala El-Bal",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-18",
+      "notified_cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "booking_open": true
     },
     "clayface": {
       "title": "Clayface",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-25",
+      "notified_cinemas": [],
+      "booking_open": false
     },
     "whalefall": {
       "title": "Whalefall",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "other-mommy": {
-      "title": "Other Mommy",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "verity": {
-      "title": "Verity",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "heart-of-the-beast": {
-      "title": "Heart of the Beast",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "street-fighter": {
-      "title": "Street Fighter",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "resident-evil": {
-      "title": "Resident Evil",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-25",
+      "notified_cinemas": [],
+      "booking_open": false
     },
     "the-odyssey": {
       "title": "The Odyssey",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "naseeb-arabic": {
-      "title": "Naseeb",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "mahmoud-el-tany-arabic": {
-      "title": "Mahmoud El Tany",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "red-flag-arabic": {
-      "title": "Red Flag",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "digger": {
-      "title": "Digger",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "avengers-endgame-encore-infinity-vision": {
-      "title": "Avengers Endgame: Encore (Infinity Vision)",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "shish-dou-arabic": {
-      "title": "Shish Dou",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "spider-man-brand-new-day": {
-      "title": "Spider-Man: Brand New Day",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "the-smurfs-timeless-adventure-volume-2": {
-      "title": "The Smurfs Timeless Adventure Volume 2",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "the-magic-faraway-tree": {
-      "title": "The Magic Faraway Tree",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "infiltrate": {
-      "title": "Infiltrate",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "no-paradise-if-you-are-killed-by-a-woman": {
-      "title": "No Paradise if You Are Killed by a Woman",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "soy-turkish": {
-      "title": "Soy",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "soy-arabic": {
-      "title": "Soy",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "the-dino-family": {
-      "title": "The Dino Family",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "enhypen-world-tour-blood-saga": {
-      "title": "ENHYPEN WORLD TOUR 'BLOOD SAGA'",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "hybe-cheering-party-3d": {
-      "title": "HYBE CHEERING PARTY 3D",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "bts-world-tour-arirang-in-s-o-paulo-live": {
-      "title": "BTS WORLD TOUR 'ARIRANG' IN SÃO PAULO: LIVE",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
-      "last_seen": "2026-10-28"
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "avengers-doomsday-infinity-vision": {
       "title": "Avengers: Doomsday (Infinity Vision)",
       "alerted": true,
       "cinemas": [
         "City Centre Alexandria",
-        "City Centre Almaza"
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-18",
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "booking_open": true
     },
     "dune-part-three": {
       "title": "Dune: Part Three",
@@ -255,151 +62,513 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
-    },
-    "the-mongoose": {
-      "title": "18TC The Mongoose",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
+      "last_seen": "2026-12-18",
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
-    },
-    "sense-and-sensibility": {
-      "title": "Sense and Sensibility",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "the-influencer-project": {
-      "title": "The Influencer Project",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "wildwood": {
-      "title": "Wildwood",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "hope-korean": {
-      "title": "Hope",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "bts-world-tour-arirang-in-s-o-paulo-delayed": {
-      "title": "BTS WORLD TOUR 'ARIRANG' IN SÃO PAULO: DELAYED",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "godzilla-minus-zero-preview-screening-japanese": {
-      "title": "Godzilla Minus Zero - Preview Screening",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
+      "booking_open": true
     },
     "the-cat-in-the-hat": {
       "title": "The Cat In The Hat",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "godzilla-minus-zero-japanese": {
       "title": "Godzilla Minus Zero",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "hadoota-arabic": {
       "title": "Hadoota",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "the-hunger-games-sunrise-on-the-reaping": {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "hexed": {
-      "title": "Hexed",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "violent-night-2": {
-      "title": "Violent Night 2",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "avengers-doomsday": {
-      "title": "Avengers: Doomsday",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria"
-      ],
-      "last_seen": "2026-10-28"
-    },
-    "jumanji-open-world": {
-      "title": "Jumanji: Open World",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "children-of-blood-and-bone": {
-      "title": "Children of Blood and Bone",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "narnia-the-magicians-nephew": {
-      "title": "Narnia: The Magician's Nephew",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "day-drinker": {
-      "title": "Day Drinker",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "matloub-3a2eleyain-arabic": {
-      "title": "Matloub 3a2eleyain",
       "alerted": true,
       "cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ]
     },
-    "moscow-cairo-arabic": {
-      "title": "Moscow Cairo",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-10-28"
-    },
-    "seventeen-world-tour-new": {
-      "title": "SEVENTEEN WORLD TOUR 'NEW_'",
+    "the-hunger-games-sunrise-on-the-reaping": {
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "alerted": true,
       "cinemas": [
-        "City Centre Almaza"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ]
+    },
+    "hexed": {
+      "title": "Hexed",
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ]
+    },
+    "violent-night-2": {
+      "title": "Violent Night 2",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "avengers-doomsday": {
+      "title": "Avengers: Doomsday",
+      "alerted": true,
+      "cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-18",
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "booking_open": true
+    },
+    "jumanji-open-world": {
+      "title": "Jumanji: Open World",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "children-of-blood-and-bone": {
+      "title": "Children of Blood and Bone",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "narnia-the-magicians-nephew": {
+      "title": "Narnia: The Magician's Nephew",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "day-drinker": {
+      "title": "Day Drinker",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "matloub-3a2eleyain-arabic": {
+      "title": "Matloub 3a2eleyain",
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-18",
+      "notified_cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "booking_open": true
+    },
+    "maserati-the-brothers": {
+      "title": "Maserati: The Brothers",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-09",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "ebenezer": {
+      "title": "Ebenezer",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "bts-world-tour-arirang-in-kaohsiung-live-viewin": {
+      "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWIN",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-21",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "bts-world-tour-arirang-in-jakarta-live-viewing": {
+      "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+      "alerted": true,
+      "cinemas": [
+        "City Centre Alexandria"
+      ],
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Alexandria"
+      ]
+    },
+    "mamsous-arabic": {
+      "title": "Mamsous",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "the-cat-in-the-hat-arabic": {
+      "title": "The Cat In The Hat",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "how-to-rob-a-bank": {
+      "title": "How to Rob a Bank",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-09",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "ciff-2026-the-second-wife-arabic": {
+      "title": "CIFF 2026: The Second Wife",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-19",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "ciff-2026-the-soft-hands-arabic": {
+      "title": "CIFF 2026: The Soft Hands",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-19",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "the-angry-birds-movie-3": {
+      "title": "The Angry Birds Movie 3",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "crypto-arabic": {
+      "title": "Crypto",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "i-play-rocky": {
+      "title": "I Play Rocky",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "belkis-turkish": {
+      "title": "Belkis",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-25",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "les-mis-rables": {
+      "title": "Les Misérables",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-25",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "dune-part-one-re-release": {
+      "title": "Dune: Part One",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "dune-part-two-re-release": {
+      "title": "Dune: Part Two",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "forgotten-island": {
+      "title": "Forgotten Island",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-25",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "sophia-arabic": {
+      "title": "Sophia",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "leila-bazet-khales-arabic": {
+      "title": "Leila Bazet Khales",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-19",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "lela-bazit-khalis-arabic": {
+      "title": "Lela Bazit Khalis",
+      "alerted": true,
+      "cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-18",
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ]
+    },
+    "dune-part-thre-preview-screening": {
+      "title": "Dune: Part Thre-Preview Screening",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-19",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "dune-part-thre": {
+      "title": "Dune: Part Thre",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-19",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "sales-booking-ashar": {
+      "title": "Sales Booking - Ashar",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-20",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "dune-part-three-preview-screening": {
+      "title": "Dune: Part Three -Preview Screening",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-14",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "the-beekeeper-2": {
+      "title": "The Beekeeper 2",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "spider-man-brand-new-brand-new-day": {
+      "title": "Spider-Man: (Brand New) Brand New Day",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "focker-in-law": {
+      "title": "Focker In-Law",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "paper-tiger": {
+      "title": "Paper Tiger",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "you-can-see-everything": {
+      "title": "You Can See Everything",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-02",
+      "notified_cinemas": [],
+      "booking_open": false
+    },
+    "gun-maaster-g9-hindi": {
+      "title": "Gun Maaster G9",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-26",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "k-pop-the-debut": {
+      "title": "K-Pop: The Debut",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "monster-mia": {
+      "title": "Monster Mia",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-01",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "travellers-hell-arabic": {
+      "title": "Traveller's Hell",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-09",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "the-odyssey-re-release": {
+      "title": "The Odyssey (Re-Release)",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "moana-arabic": {
+      "title": "Moana",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-10",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "above-the-below": {
+      "title": "Above the Below",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "jumbo": {
+      "title": "Jumbo",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "grin": {
+      "title": "Grin",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "bury-the-devil": {
+      "title": "Bury The Devil",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-15",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "river": {
+      "title": "River",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "sonic-the-hedgehog-4": {
+      "title": "Sonic The Hedgehog 4",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "artificial": {
+      "title": "Artificial",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "visitation": {
+      "title": "Visitation",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-18",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "double-oh-7-arabic": {
+      "title": "Double Oh 7",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-16",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
